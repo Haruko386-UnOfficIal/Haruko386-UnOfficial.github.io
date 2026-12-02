@@ -15,6 +15,21 @@
     "top": true
   },
   {
+    "slug": "change",
+    "file": "change.md",
+    "title": "I've never changed",
+    "date": "2026-12-01",
+    "categories": [
+      "Diary"
+    ],
+    "tags": [
+      "diary"
+    ],
+    "cover": "assets/changed.jpg",
+    "excerpt": "The alpha 我从未改变过…… The Beta 从2023年，到现在；这么多年过去了，It has been such a long time. 我从未改变。 我并不是说，我完全没有任何变化。我当然有。只不过，这些变化，不是我本质的变化，只是随着我年龄的增长，我的理智可以大部分时候都可以战胜我感情的部分，采取合理的做法。 这算我的改变吗？ Well,",
+    "top": false
+  },
+  {
     "slug": "young",
     "file": "young.md",
     "title": "你永远不会比现在更年轻了",
@@ -25,21 +40,6 @@
     "tags": [],
     "cover": "https://i.imgs.ovh/2026/11/21/999e8312c6acffb9794d240eb38dadc0.jpg",
     "excerpt": "Zero The cashier at your grocery store The foreman at your plant The guy tailgating you home on the highway The telemarketer calling you during dinner Every teacher you've ever had",
-    "top": false
-  },
-  {
-    "slug": "reflection",
-    "file": "reflection.md",
-    "title": "时间与爱情",
-    "date": "2026-11-13",
-    "categories": [
-      "Diary"
-    ],
-    "tags": [
-      "diary"
-    ],
-    "cover": "static/banner/2026-11-13.webp",
-    "excerpt": "The Alpha 2026年，我最有感触的一句话是： 当年人们都说，Niko拿下Major冠军只是时间问题；后来，时间是个问题。 我对Niko这个职业选手的过去，甚至对CS这个游戏没什么了解(我都不玩CS)，我只是了解过Niko这个人的过去。是啊——时间。时间是个问题 我在22年春节之后，我已经习惯了一个人的日子，更准确来说，我习惯了单身的日子。我还一直很",
     "top": false
   },
   {
@@ -55,21 +55,6 @@
     ],
     "cover": "static/banner/2026-10-22-1.jpg",
     "excerpt": "不知不觉中，也来到研三了。 前年的这个时候，自己总觉得自己要做些什么，但不知道做什么；去年这个时候自己项目做出来了，然后一直在摸鱼瞎玩；今年这个时候，要开始焦虑毕业了。 出路，在哪里？ 我8月20号从上海结束第一段实习回到学校；大概在九月初的时候，我在软件上投递过一些岗位。那个时候投，最好的结果就是已读，回复的几个都是直接拒绝。 那时候理由，可以说是因为目前",
-    "top": false
-  },
-  {
-    "slug": "alone",
-    "file": "alone.md",
-    "title": "I feel lonely",
-    "date": "2026-09-25",
-    "categories": [
-      "Diary"
-    ],
-    "tags": [
-      "diary"
-    ],
-    "cover": "static/banner/2026-09-25-1.png",
-    "excerpt": "我感到很孤独 在我小的时候，妈妈就这样告诉我： 多出去走走，交点朋友，和他们一起玩，这样你就不会觉得孤独了。 但不论从任何方面，我都感到很孤独。我是真真切切感觉，我漂浮在一作空岛上。我自己最感兴趣的一些事情，没有人能和我一起做。 Friends 我这样做了，我这样做了很多年，我为了能够和朋友们在一起，不显得不合群，我在2023年之后甚至搞起了抽象；但只有我自",
     "top": false
   },
   {
