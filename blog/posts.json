@@ -15,6 +15,21 @@
     "top": true
   },
   {
+    "slug": "loveable",
+    "file": "loveable.md",
+    "title": "我、爱、被爱、亲密关系",
+    "date": "2026-12-18",
+    "categories": [
+      "Diary"
+    ],
+    "tags": [
+      "diary"
+    ],
+    "cover": "static/banner/2026-11-01.webp",
+    "excerpt": "The alpha 近期，我一直受困于我的感情；我不知道所有追求亲密关系的过程都是这样，至少我目前的状态就是一点不知道对方的想法，然而我的大脑更多的是想到对方不在意我，并没有想和我建立亲密关系。 这并不是很重要，因为喜欢一个人，不是一方的一厢情愿，我并不会因为对方不喜欢我，我就会怎么样怎么样。 我近期的烦恼，是我不知道是否要继续下去；因为我能感受到，我的身体",
+    "top": false
+  },
+  {
     "slug": "change",
     "file": "change.md",
     "title": "I've never changed",
