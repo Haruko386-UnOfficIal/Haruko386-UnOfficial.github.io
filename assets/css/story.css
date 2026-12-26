@@ -112,6 +112,26 @@ html[data-view="home"] .story { display: none; }
 .cover .berry { right: 19%; top: 10%; transform: rotate(15deg); width: 16%; }
 .cover .tape { left: 21%; bottom: 9%; transform: rotate(13deg); width: 16%; }
 .cover .fire { right: 27%; bottom: 16%; transform: rotate(9deg); width: 17%; }
+/* F1 and Z30 share a single row, unlike the four-sticker sheet. */
+.cover .f1, .cover .z30 {
+  background-image: url("../images/story-hobbies.png");
+  background-size: 200% 100%;
+}
+.cover .f1 { left: 23%; top: 17%; transform: translateY(-50%) rotate(-10deg); }
+.cover .rog {
+  width: 14%;
+  left: 39%;
+  top: 68%;
+  aspect-ratio: 3 / 2;
+  background: url("../images/story-rog.png") center / contain no-repeat;
+  transform: translateY(-50%) rotate(-12deg);
+}
+.cover .z30 {
+  background-position: 100% 0;
+  right: 6%;
+  top: 53%;
+  transform: translateY(-50%) rotate(12deg);
+}
 
 .leaf h2 {
   display: flex;
@@ -210,8 +230,11 @@ html[data-view="home"] .story { display: none; }
   .cover i { max-width: 21dvh; }
   .cover .mountain { width: 36%; left: 7%; top: 12%; }
   .cover .berry { width: 27%; right: 10%; top: 16%; }
-  .cover .tape { width: 32%; left: 10%; bottom: 20%; }
-  .cover .fire { width: 32%; right: 10%; bottom: 18%; }
+  .cover .f1 { width: 31%; left: 51%; top: 10%; transform: translate(-50%, -50%) rotate(-9deg); }
+  .cover .rog { width: 21%; left: 52%; top: 31%; transform: translate(-50%, -50%) rotate(8deg); }
+  .cover .tape { width: 29%; left: 6%; bottom: 23%; }
+  .cover .fire { width: 28%; right: 5%; bottom: 23%; }
+  .cover .z30 { width: 32%; right: 50%; top: 73%; transform: translate(50%, -50%) rotate(-8deg); }
   .book .cover { font-size: min(10vw, 9dvh); }
   .cover > span { top: 48%; }
   .leaf h2 { padding: 6%; }
